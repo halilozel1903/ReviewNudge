@@ -58,9 +58,9 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.ReviewNudge:reviewnudge:1.0.0")
+    implementation("com.github.halilozel1903.ReviewNudge:reviewnudge:1.0.1")
     // Pure Kotlin policy engine only (for KMP/JVM modules):
-    // implementation("com.github.halilozel1903.ReviewNudge:reviewnudge-core:1.0.0")
+    // implementation("com.github.halilozel1903.ReviewNudge:reviewnudge-core:1.0.1")
 }
 ```
 
