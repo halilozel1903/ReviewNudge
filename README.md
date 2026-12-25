@@ -186,7 +186,7 @@ assertTrue(tracker.currentDecision().isEligible)
 ## Requirements
 
 - Android with `minSdk` 24 or higher
-- `compileSdk` 37.1 or higher (Compose BOM 2026.12 asks for it)
+- `compileSdk` 37.2 or higher
 - For the pure Kotlin module: any JVM or Android project on Java 17
 - To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
 
